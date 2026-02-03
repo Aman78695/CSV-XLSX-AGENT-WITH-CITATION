@@ -1,0 +1,7 @@
+streamlit>=1.35
+pandas>=2.2
+openpyxl>=3.1
+agno>=1.0.0
+google-genai>=0.3.0
+pydantic>=2.7
+tabulate
